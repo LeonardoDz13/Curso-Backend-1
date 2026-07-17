@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Turno Psicologa Martinez",
+    "description": "Sesion de una hora",
+    "duration": 60,
+    "price": 1500,
+    "category": "Psicologia",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Turno Fonoaudiologa Perez",
+    "description": "Sesion de una hora",
+    "duration": 60,
+    "price": 1200,
+    "category": "Fonoaudiologia",
+    "available": true
+  }
+]
